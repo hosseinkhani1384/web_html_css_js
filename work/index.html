@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="fa" style="font-family: vazir" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>پاسارگاد</title>
+    <link rel="icon" type="image/png" href="images/images.png">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font/dist/font-face.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="body">
+    <div class="topnav"></div>
+    <nav class="navbar">
+      <ul class="list-links">
+        <li><a href="#">پورتال داخلی</a></li>
+        <li><a href="#">فناوری اطلاعات و ارتباطات</a></li>
+        <li><a href="#">مدیریت یک پارچه</a></li>
+        <li><a href="#">اسناد فنی</a></li>
+        <li><a href="#">برنامه ریزی و تولید</a></li>
+        <li><a href="#">شرکت های زیر مجموعه</a></li>
+      </ul>
+
+      <div class="search-navbar">
+        <input
+          type="search"
+          name="inp-navbar"
+          id="inp-navbar"
+          placeholder="جستوی این سایت"
+        />
+        <label for="inp-navbar"
+          ><img src="./images/search.png" alt="image" class="image-navbar"
+        /></label>
+      </div>
+      <img
+        src="./images/menu.png"
+        alt=""
+        class="menu-hamberger"
+        onclick="show_menu()"
+      />
+    </nav>
+
+    <div class="container">
+      <aside class="sidebar">
+        <ul class="menu-sidebar">
+          <li onclick="togglesubmenu('submenu1-sidebar')">
+            اسناد و مدارک سازمانی
+          </li>
+          <ul class="submenu1-sidebar submenu-sidebar">
+            <li>گزارش مناطق</li>
+            <li>مستندات فروش مناطق</li>
+            <li>لیست تامین کننده گان پشتیبان</li>
+            <li>لیست تامین کننده گان اصلی</li>
+            <li>لیست سیاه تامین کنندگان</li>
+            <li>اسناد عمومی</li>
+            <li>گزارش حوزه مدیریت</li>
+          </ul>
+          <li onclick="togglesubmenu('submenu2-sidebar')">اطلاعات سازمانی</li>
+          <ul class="submenu2-sidebar submenu-sidebar">
+            <li>اخبار و اطلاعیه ها</li>
+            <li>اخبار</li>
+            <li>اطلاعیه های منابع انسانی</li>
+            <li>اطلاعیه ها</li>
+            <li>مناسبت ها</li>
+          </ul>
+          <li>آلبوم عکس</li>
+          <li>کافه پاسارگاد</li>
+          <li>مسابقات</li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        <div class="card1-items">
+          <div class="card1">
+            <div class="header1-card1">آلبوم عکس</div>
+            <div class="header2-card1">آرشیو</div>
+            <div class="image-card1"></div>
+            <div class="circle-item-card1">
+              <img
+                class="circle1-card1 circle-card"
+                src="./images/circle.png"
+                onclick="toggleimage('circle1-card1','./images/photo-1526779259212-939e64788e3c.jpg')"
+              />
+              <img
+                class="circle2-card1 circle-card"
+                src="./images/circle.png"
+                onclick="toggleimage('circle2-card1','./images/image-optimisation-scaled.jpg')"
+              />
+            </div>
+          </div>
+
+          <div class="card1-type2">
+            <div class="header1-card1">اطلاعیه ها</div>
+            <div class="header2-card1">آرشیو</div>
+            <p class="header-card1">
+              لورم ايپسوم متن سافتکی يا توليد سادکی تامفهوم از صنعت چاپ، وبا
+              استفاده از طراحان كرافيک است
+            </p>
+            <div class="container-card1-type2">
+              <div class="image-type2-card1"></div>
+              <div class="subcontainer-card1-type2">
+                <p class="info-card1-type2">
+                  لورم اييسوم متن ساختكى با توليد سادکی نامغیوم از صنعت چاپ، و
+                  یا استفاده از طراحان كرافيک است. چايكرها ومتون بلكه روزتامه
+                  ومجله در ستون وسطرانچتان كه لازم است
+                </p>
+                <div class="footer-card1-type2">
+                  <div class="date-card1-type2">١٢٥١/٢/١٥</div>
+                  <div class="view-card1-type2">
+                    <div class="counterview">۱۵۲</div>
+                    <img src="./images/eye.png" alt="" />
+                  </div>
+                </div>
+                <button
+                  style="
+                    background-color: red;
+                    color: white;
+                    padding: 5px;
+                    border-radius: 10px;
+                    width: 50%;
+                    margin: 0 auto;
+                  "
+                >
+                  مشاهده
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card1-type3">
+            <div class="header1-card1">مناسبت ها</div>
+            <div class="header2-card1">آرشیو</div>
+            <div class="all-card-type3">
+              <div class="container-card1-type3">
+                <p style="color: red; font-weight: 700">
+                  لوازم ایپسوم متن ساختگی
+                </p>
+                <p class="info-card1-type3">
+                  چاپگر ها و متون بلکه روزنامه و مجله در ستون در تعریف به منظور
+                  شکل گیری در تمام
+                </p>
+                <div class="footer-card1-type3">
+                  <div class="date-card1-type3">١٢٥١/٢/١٥</div>
+                  <div class="view-card1-type3">
+                    <div class="counterview">۱۵۲</div>
+                    <img src="./images/eye.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <div class="container-card1-type3">
+                <p class="info-card1-type3">
+                  چاپگر ها و متون بلکه روزنامه و مجله در ستون در تعریف به منظور
+                  شکل گیری در تمام
+                </p>
+                <div class="footer-card1-type3">
+                  <div class="date-card1-type3">١٢٥١/٢/١٥</div>
+                  <div class="view-card1-type3">
+                    <div class="counterview">۱۵۲</div>
+                    <img src="./images/eye.png" alt="" />
+                  </div>
+                </div>
+              </div>
+              <div class="container-card1-type3">
+                <p class="info-card1-type3">
+                  چاپگر ها و متون بلکه روزنامه و مجله در ستون در تعریف به منظور
+                  شکل گیری در تمام
+                </p>
+                <div class="footer-card1-type3">
+                  <div class="date-card1-type3">١٢٥١/٢/١٥</div>
+                  <div class="view-card1-type3">
+                    <div class="counterview">۱۵۲</div>
+                    <img src="./images/eye.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card2-items">
+          <div class="card2">
+            <div class="header-card2">کافه پاسارگاد</div>
+            <div class="info-card2">
+              <div class="item-card2">گپ و گفتگو</div>
+              <div class="item-card2">نقد فیلم</div>
+              <div class="item-card2">نقد کتاب</div>
+              <div class="item-card2">آلبوم عکس</div>
+            </div>
+          </div>
+          <div class="card2">
+            <div class="header-card2">مسابقات پاسارگاد</div>
+            <div class="info-card2">
+              <div class="item-card2">شرح مسابقات</div>
+              <div class="item-card2">دوره ها</div>
+              <div class="item-card2">افراد برتر</div>
+              <div class="item-card2">مسابقات آینده</div>
+            </div>
+          </div>
+          <div class="card2">
+            <div class="header-card2">کتابخانه دیجیتال</div>
+            <div class="info-card2">
+              <div class="item-card2">دستورالعمل رفاهی</div>
+              <div class="item-card2">کتابچه جامعه پذیری</div>
+              <div class="item-card2">کتابچه راهنمای تیم</div>
+              <div class="item-card2">کتابچه رفتار سازمانی</div>
+            </div>
+          </div>
+          <div class="card2">
+            <div class="header-card2">چارت مجتمع سازمان</div>
+            <div class="info-card2">
+              <div class="items-card2-dif">
+                <div class="item-card2">تهران</div>
+                <div class="item-card2">دفتر مرکزی</div>
+              </div>
+              <div class="items-card2-dif">
+                <div class="item-card2">آبادان</div>
+                <div class="item-card2">ماهشهر</div>
+              </div>
+              <div class="items-card2-dif">
+                <div class="item-card2">تبریز</div>
+                <div class="item-card2">شیراز</div>
+              </div>
+              <div class="items-card2-dif">
+                <div class="item-card2">اراک</div>
+                <div class="item-card2">بندرعباس</div>
+              </div>
+            </div>
+          </div>
+          <div class="card2">
+            <div class="header-card2">تلوبیون پاسارگاد</div>
+            <div class="info-card2">
+              <div class="item-card2">دوره آموزشی مبتدی</div>
+              <div class="item-card2">دوره آموزشی رده۱</div>
+              <div class="item-card2">دوره آموزشی رده۲</div>
+              <div class="item-card2">دوره آموزشی رده۳</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer">
+          <div class="footer-items">
+            <img src="./images/scissors.png" alt="scissors" />
+            <div><p>رزرو ارایشگاه مردانه</p></div>
+          </div>
+          <div class="footer-items">
+            <img src="./images/hand-platter.png" alt="" />
+            <div><p>غذای روزانه مهمان</p></div>
+          </div>
+          <div class="footer-items">
+            <img src="./images/calendar-days.png" alt="" />
+            <div><p>رزرو سالن جلسات</p></div>
+          </div>
+          <div class="footer-items">
+            <img src="./images/hamburger.png" alt="" />
+            <div><p>درگاه ثبت نام غذای روزانه</p></div>
+          </div>
+          <div class="footer-items">
+            <img src="./images/handshake.png" alt="" />
+            <div><p>سامانه نظام انتقادات و پیشنهادات</p></div>
+          </div>
+          <div class="footer-items">
+            <img src="./images/handshake.png" alt="" />
+            <div><p>سامانه نظام انتقادات و پیشنهادات</p></div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
